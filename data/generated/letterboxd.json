@@ -1,6 +1,16 @@
 {
   "recentWatches": [
     {
+      "title": "Eternity",
+      "year": 2025,
+      "rating": 4,
+      "watchedDate": "2026-11-28",
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/3/3/9/0/1143390-eternity-2025-1-0-600-0-900-crop.jpg?v=adc98f0553",
+      "review": "this is like modern day click i’m torn into pieces",
+      "link": "https://letterboxd.com/minieminems/film/eternity-2025-1/"
+    },
+    {
       "title": "The Proposal",
       "year": 2009,
       "rating": 4,
@@ -89,19 +99,19 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/4/6/9/47469-twilight-0-600-0-900-crop.jpg?v=f347bd6a28",
       "review": "just went to all the filming locations in oregon so it called for a rewatch. it’s still gas",
       "link": "https://letterboxd.com/minieminems/film/twilight-2008/"
-    },
-    {
-      "title": "The Twilight Saga: New Moon",
-      "year": 2009,
-      "rating": 3.5,
-      "watchedDate": "2026-09-19",
-      "rewatch": true,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/4/8/0/40480-the-twilight-saga-new-moon-0-600-0-900-crop.jpg?v=ba5ab4ba1e",
-      "review": "not enough edward in this movie and bella is PLAYINNG my poor boy jacob :( she belongs to the streets 👉🏼",
-      "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-new-moon/"
     }
   ],
   "allWatches": [
+    {
+      "title": "Eternity",
+      "year": 2025,
+      "rating": 4,
+      "watchedDate": "2026-11-28",
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/3/3/9/0/1143390-eternity-2025-1-0-600-0-900-crop.jpg?v=adc98f0553",
+      "review": "this is like modern day click i’m torn into pieces",
+      "link": "https://letterboxd.com/minieminems/film/eternity-2025-1/"
+    },
     {
       "title": "The Proposal",
       "year": 2009,
@@ -591,16 +601,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/2/5/1/6/52516-django-unchained-0-600-0-900-crop.jpg?v=f02aed63a3",
       "review": "Watched on Monday October 13, 2025.",
       "link": "https://letterboxd.com/minieminems/film/django-unchained/"
-    },
-    {
-      "title": "Another Simple Favor",
-      "year": 2025,
-      "rating": 1,
-      "watchedDate": "2025-09-14",
-      "rewatch": false,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/7/2/4/0/877240-another-simple-favor-0-600-0-900-crop.jpg?v=88c4688885",
-      "review": "what the damn hell",
-      "link": "https://letterboxd.com/minieminems/film/another-simple-favor/"
     }
   ],
   "favorites": [
@@ -737,7 +737,7 @@
   ],
   "stats": {
     "totalLogged": 50,
-    "averageRating": 3.8,
+    "averageRating": 3.9,
     "rewatches": 13
   },
   "lastUpdated": "2026-11-29"
