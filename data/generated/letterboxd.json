@@ -1,6 +1,16 @@
 {
   "recentWatches": [
     {
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "rating": 4,
+      "watchedDate": "2026-12-22",
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/1/2/8/8/611288-project-hail-mary-0-600-0-900-crop.jpg?v=ac31b6ec03",
+      "review": "i love rocky :/ i hate space movies so believe me when i say it’s good",
+      "link": "https://letterboxd.com/minieminems/film/project-hail-mary/"
+    },
+    {
       "title": "Eternity",
       "year": 2025,
       "rating": 4,
@@ -89,20 +99,20 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/0/8/8/37088-the-twilight-saga-eclipse-0-600-0-900-crop.jpg?v=b7981ac336",
       "review": "the amount of times edward has had to cuck only for bella to choose him every time. she has her cake and is eating it too. with no consequences. i remember watching this as a pre teen thinking i wanted to be her so bad 😭😭",
       "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-eclipse/"
-    },
-    {
-      "title": "The Twilight Saga: New Moon",
-      "year": 2009,
-      "rating": 3.5,
-      "watchedDate": "2026-09-19",
-      "rewatch": true,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/4/8/0/40480-the-twilight-saga-new-moon-0-600-0-900-crop.jpg?v=ba5ab4ba1e",
-      "review": "not enough edward in this movie and bella is PLAYINNG my poor boy jacob :( she belongs to the streets 👉🏼",
-      "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-new-moon/"
     }
   ],
   "allWatches": [
     {
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "rating": 4,
+      "watchedDate": "2026-12-22",
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/1/2/8/8/611288-project-hail-mary-0-600-0-900-crop.jpg?v=ac31b6ec03",
+      "review": "i love rocky :/ i hate space movies so believe me when i say it’s good",
+      "link": "https://letterboxd.com/minieminems/film/project-hail-mary/"
+    },
+    {
       "title": "Eternity",
       "year": 2025,
       "rating": 4,
@@ -191,16 +201,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/0/8/8/37088-the-twilight-saga-eclipse-0-600-0-900-crop.jpg?v=b7981ac336",
       "review": "the amount of times edward has had to cuck only for bella to choose him every time. she has her cake and is eating it too. with no consequences. i remember watching this as a pre teen thinking i wanted to be her so bad 😭😭",
       "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-eclipse/"
-    },
-    {
-      "title": "The Twilight Saga: New Moon",
-      "year": 2009,
-      "rating": 3.5,
-      "watchedDate": "2026-09-19",
-      "rewatch": true,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/4/8/0/40480-the-twilight-saga-new-moon-0-600-0-900-crop.jpg?v=ba5ab4ba1e",
-      "review": "not enough edward in this movie and bella is PLAYINNG my poor boy jacob :( she belongs to the streets 👉🏼",
-      "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-new-moon/"
     }
   ],
   "favorites": [
@@ -228,7 +228,7 @@
   "stats": {
     "totalLogged": 10,
     "averageRating": 3.8,
-    "rewatches": 4
+    "rewatches": 3
   },
   "lastUpdated": "2026-12-23"
 }
