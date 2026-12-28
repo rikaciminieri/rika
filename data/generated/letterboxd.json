@@ -1,6 +1,16 @@
 {
   "recentWatches": [
     {
+      "title": "Ray Gunn",
+      "year": 2026,
+      "rating": 3,
+      "watchedDate": "2026-12-28",
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/1/6/844916-ray-gunn-0-600-0-900-crop.jpg?v=fa18cd163d",
+      "review": "Watched on Monday December 28, 2026.",
+      "link": "https://letterboxd.com/minieminems/film/ray-gunn/"
+    },
+    {
       "title": "Project Hail Mary",
       "year": 2026,
       "rating": 4,
@@ -89,20 +99,20 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/0/7/7/15077-the-twilight-saga-breaking-dawn-part-1-0-600-0-900-crop.jpg?v=00df403dcd",
       "review": "very apparent cash grab but i’m still down",
       "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-breaking-dawn-part-1/"
-    },
-    {
-      "title": "The Twilight Saga: Eclipse",
-      "year": 2010,
-      "rating": 4,
-      "watchedDate": "2026-09-20",
-      "rewatch": true,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/0/8/8/37088-the-twilight-saga-eclipse-0-600-0-900-crop.jpg?v=b7981ac336",
-      "review": "the amount of times edward has had to cuck only for bella to choose him every time. she has her cake and is eating it too. with no consequences. i remember watching this as a pre teen thinking i wanted to be her so bad 😭😭",
-      "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-eclipse/"
     }
   ],
   "allWatches": [
     {
+      "title": "Ray Gunn",
+      "year": 2026,
+      "rating": 3,
+      "watchedDate": "2026-12-28",
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/1/6/844916-ray-gunn-0-600-0-900-crop.jpg?v=fa18cd163d",
+      "review": "Watched on Monday December 28, 2026.",
+      "link": "https://letterboxd.com/minieminems/film/ray-gunn/"
+    },
+    {
       "title": "Project Hail Mary",
       "year": 2026,
       "rating": 4,
@@ -191,16 +201,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/0/7/7/15077-the-twilight-saga-breaking-dawn-part-1-0-600-0-900-crop.jpg?v=00df403dcd",
       "review": "very apparent cash grab but i’m still down",
       "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-breaking-dawn-part-1/"
-    },
-    {
-      "title": "The Twilight Saga: Eclipse",
-      "year": 2010,
-      "rating": 4,
-      "watchedDate": "2026-09-20",
-      "rewatch": true,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/0/8/8/37088-the-twilight-saga-eclipse-0-600-0-900-crop.jpg?v=b7981ac336",
-      "review": "the amount of times edward has had to cuck only for bella to choose him every time. she has her cake and is eating it too. with no consequences. i remember watching this as a pre teen thinking i wanted to be her so bad 😭😭",
-      "link": "https://letterboxd.com/minieminems/film/the-twilight-saga-eclipse/"
     }
   ],
   "favorites": [
@@ -227,8 +227,8 @@
   ],
   "stats": {
     "totalLogged": 10,
-    "averageRating": 3.8,
-    "rewatches": 3
+    "averageRating": 3.7,
+    "rewatches": 2
   },
-  "lastUpdated": "2026-12-27"
+  "lastUpdated": "2026-12-28"
 }
